@@ -1,6 +1,6 @@
 # Muhammad Hammad Latif
 
-ML/AI engineer based in Islamabad, Pakistan. I build and ship practical AI systems: computer vision, ML evaluation, industrial/IoT intelligence and production apps. B.S. Computer and Information Sciences, PIEAS.
+ML/AI engineer based in Pakistan. I build and ship practical AI systems: computer vision, ML evaluation, industrial/IoT intelligence and production apps. B.S. Computer and Information Sciences, PIEAS.
 
 ## Products and projects
 
